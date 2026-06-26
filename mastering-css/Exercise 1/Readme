@@ -1,0 +1,17 @@
+It currently displays red. The winning rule is #main-text { color: red; }.
+ That rule wins because ID selectors have higher specificity than a 
+ class selector (.highlight) or a type selector (p). In CSS, the rule
+  with the highest selector specificity wins, and if specificity ties 
+  then later source order wins.
+
+
+  2.Add one new CSS rule using the same ID selector, later in the stylesheet:
+
+
+That works because it has the same specificity as the existing
+ #main-text rule and appears later, so it overrides the earlier red.
+
+
+ 3.I cannot use an ID selector or inline styles, you can still force green with one rule by combining selectors and using !important:
+
+This uses a combined selector and !important to override the earlier rules.
